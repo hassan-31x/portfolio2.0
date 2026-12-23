@@ -24,19 +24,19 @@ export const Timeline = () => {
       title: '2024–Present',
       content: [
         {
-          title: 'AI Product Engineer at Useryze',
+          title: 'AI Engineer at Global Tech Solutions',
           description:
-            'Joined in December 2024. Built a RAG content system connecting source ingestion, semantic retrieval, generation, editing, and export.',
+            'Joined in May 2024. Built the RAG pipeline behind Postloom, automated a 120,000-product supplier sync to Shopify, and delivered mobile and CRM apps for Aga Khan Hospital research and US daycare operators.',
         },
       ],
     },
     {
-      title: '2024–2025',
+      title: '2023–Present',
       content: [
         {
-          title: 'Full-Stack Engineer at GT Solutions USA',
+          title: 'Freelance Web Developer, Fiverr and Independent',
           description:
-            'Built role-based CRM and mobile systems for US daycares serving 1,000+ staff, alongside tools for Aga Khan Hospital’s food survey research.',
+            'Worked from October 2023 to August 2024, then again from September 2025. Developed the Ask MYDV agent, served the segmentation model behind ReFrame, co-developed MyDealershipView, and completed 14+ Fiverr projects.',
         },
       ],
     },
@@ -61,7 +61,7 @@ export const Timeline = () => {
         {
           title: 'Junior Full-Stack Developer at Xeverse.io',
           description:
-            'Worked from June to November on the responsive DataPlus frontend, communicating the quality and model readiness of AI training datasets.',
+            'Worked from June to November on a Next.js CRM for 10,000+ records and the frontend of DataPlus, an AI training-data platform.',
         },
       ],
     },

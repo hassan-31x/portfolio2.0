@@ -21,7 +21,7 @@ export const portfolioEntries: SearchEntry[] = [
     href: '/about',
     kind: 'Page',
     keywords:
-      'experience career timeline skills Useryze LangChain LangGraph education Habib awards',
+      'experience career timeline skills Global Tech Solutions GT Solutions freelance Fiverr Xeverse LangChain LangGraph education Habib awards',
   },
   {
     title: 'Projects',

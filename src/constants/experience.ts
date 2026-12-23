@@ -1,42 +1,38 @@
 export type WorkExperience = {
   company: string
-  logoUrl: string
+  logoUrl?: string
   href: string
   badges: string[]
   location: string
   title: string
-  start: string
-  end: string | null
+  period: string
   description: string
   skills: string[]
 }
 
 export const workExperience: WorkExperience[] = [
   {
-    company: 'Useryze',
-    href: 'https://useryze.com',
-    badges: ['RAG', 'AI Content'],
+    company: 'Global Tech Solutions',
+    href: 'https://gtsolutionsusa.com',
+    badges: ['RAG', 'Automation'],
     location: 'Remote',
-    title: 'AI Product Engineer',
-    logoUrl: '/images/useryze.jpeg',
-    start: 'Dec 2024',
-    end: null,
+    title: 'AI Engineer',
+    logoUrl: '/images/gtsolutions.webp',
+    period: 'May 2024 - Present',
     description:
-      'Built an end-to-end AI content system using OpenAI, LangChain, Pinecone, Next.js, and Prisma. Connected Python scraping jobs to an authenticated source-to-draft workflow covering ingestion, document splitting, embeddings, semantic retrieval, generation, editing, storage, and export. Also built a Payload CMS-powered landing page for conversion optimization and A/B testing, deployed on VPS and AWS Amplify.',
-    skills: ['Python', 'OpenAI', 'LangChain', 'Pinecone', 'Next.js', 'Prisma', 'Payload CMS', 'AWS Amplify'],
+      'Built the RAG pipeline behind Postloom, a content workspace that embeds client posts in Pinecone and retrieves client-scoped context for LLM drafts. Automated the daily sync of a 120,000-product supplier feed to 2 Shopify stores, updating 16,600+ listings per run. Delivered an offline-first survey app for a WHO-funded nutrition study at Aga Khan Hospital, and shipped web and mobile CRM apps with role-based access for US daycare operators managing 1,000+ staff.',
+    skills: ['LangChain', 'Pinecone', 'OpenAI', 'Python', 'Next.js', 'React Native', 'Docker', 'AWS'],
   },
   {
-    company: 'GT Solutions USA',
-    href: 'https://gtsolutionsusa.com',
-    badges: ['CRM', 'Mobile Apps'],
+    company: 'Fiverr and Independent',
+    href: '/projects#client-projects',
+    badges: ['LLM Agents', 'Web Development'],
     location: 'Remote',
-    title: 'Full-Stack Engineer',
-    logoUrl: '/images/gtsolutions.webp',
-    start: 'May 2024',
-    end: 'Jun 2025',
+    title: 'Freelance Web Developer',
+    period: 'Oct 2023 - Aug 2024, Sep 2025 - Present',
     description:
-      'Built full-stack and mobile systems for operational workflows, including role-based CRM products for US daycares serving 1,000+ staff. Created an admin panel for Aga Khan Hospital’s food survey research and added location access and offline data management to the mobile app.',
-    skills: ['Next.js', 'React', 'TypeScript', 'Node.js', 'Express', 'MongoDB', 'React Native'],
+      'Developed Ask MYDV, an LLM agent that streams cited answers from live dealership records through read-only tools. Served BiRefNet segmentation on RunPod serverless GPUs for ReFrame, which processes up to 50 vehicle photos per session. Co-developed MyDealershipView, a multi-tenant dealer management system, connected 6 UK dealer sites to live inventory, and completed 14+ Fiverr projects, including Stripe storefronts.',
+    skills: ['Next.js', 'TypeScript', 'PostgreSQL', 'Python', 'FastAPI', 'Docker'],
   },
   {
     company: 'Xeverse.io',
@@ -45,10 +41,9 @@ export const workExperience: WorkExperience[] = [
     location: 'Remote',
     title: 'Junior Full-Stack Developer',
     logoUrl: '/images/xeverse.jpeg',
-    start: 'Jun 2023',
-    end: 'Nov 2023',
+    period: 'Jun 2023 - Nov 2023',
     description:
-      'Delivered the responsive frontend for DataPlus, an AI-data platform offering human-verified, rights-secured, training-ready datasets. Built reusable content sections, interactive animations, and conversion flows to communicate data quality, compliance, and model readiness.',
-    skills: ['React', 'JavaScript', 'HTML', 'CSS'],
+      'Designed a Next.js CRM for 10,000+ records and the frontend of DataPlus, an AI training-data platform.',
+    skills: ['Next.js', 'React', 'JavaScript', 'HTML', 'CSS'],
   },
 ]

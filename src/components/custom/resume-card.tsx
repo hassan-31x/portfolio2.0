@@ -4,10 +4,11 @@ import { LayoutGroup } from 'motion/react'
 import Link from 'next/link'
 import Image from 'next/image'
 import React from 'react'
+import { Laptop } from 'lucide-react'
 import StackItem from './stack-item'
 
 interface ResumeCardProps {
-  logoUrl: string
+  logoUrl?: string
   altText: string
   title: string
   subtitle?: string
@@ -30,8 +31,7 @@ export const ResumeCard = ({
   return (
     <Link
       href={href || '#'}
-      target="_blank"
-      rel="noopener noreferrer"
+      {...(href?.startsWith('/') ? {} : { target: '_blank', rel: 'noopener noreferrer' })}
       className="block cursor-pointer"
     >
       <div className="flex flex-col justify-between md:flex-row md:items-start">
@@ -75,13 +75,22 @@ export const ResumeCard = ({
             </div>
           )}
         </div>
-        <Image
-          src={logoUrl}
-          alt={altText}
-          width={48}
-          height={48}
-          className="hidden size-12 shrink-0 rounded-md object-contain md:block"
-        />
+        {logoUrl ? (
+          <Image
+            src={logoUrl}
+            alt={altText}
+            width={48}
+            height={48}
+            className="hidden size-12 shrink-0 rounded-md object-contain md:block"
+          />
+        ) : (
+          <div
+            aria-hidden
+            className="hidden size-12 shrink-0 items-center justify-center rounded-md border border-neutral-200 text-neutral-500 md:flex dark:border-neutral-700 dark:text-neutral-400"
+          >
+            <Laptop className="size-5" />
+          </div>
+        )}
       </div>
     </Link>
   )

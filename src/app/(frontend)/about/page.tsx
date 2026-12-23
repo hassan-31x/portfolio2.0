@@ -19,9 +19,10 @@ const AboutPage = () => {
         </Subheading>
 
         <p className="text-secondary max-w-lg mt-3 text-sm md:text-sm px-4">
-          At Useryze, I build AI content workflows from source ingestion through retrieval and draft
-          generation to editing and export. My background in full-stack engineering helps me connect
-          model capabilities to the interfaces, data, and infrastructure a product needs.
+          At Global Tech Solutions, I build RAG content workflows, large-scale commerce automation, and
+          mobile apps. I also freelance on LLM agents and dealership software. My background
+          in full-stack engineering helps me connect model capabilities to the interfaces, data, and
+          infrastructure a product needs.
         </p>
         <p className="text-secondary max-w-lg mt-3 text-sm md:text-sm px-4">
           My projects include a real-time restaurant voice agent and Khaata360, a bilingual finance

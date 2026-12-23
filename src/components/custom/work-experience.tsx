@@ -32,7 +32,7 @@ const WorkExperience = () => {
               subtitle={work.title}
               href={work.href}
               badges={work.badges}
-              period={`${work.start} - ${work.end ?? 'Present'}`}
+              period={work.period}
               description={work.description}
               skills={work.skills}
             />
